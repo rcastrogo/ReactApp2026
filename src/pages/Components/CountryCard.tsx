@@ -10,22 +10,22 @@ export default function CountryCard({ country }: CountryCardProps) {
     <div className="bg-card border rounded-2xl shadow-md p-5 hover:shadow-xl transition max-w-md w-full">
       {/* Flag */}
       <img
-        src={country.flags?.png}
-        alt={country.flags?.alt || country.name.common}
+        src={country.flag}
+        alt={country.flags || country.name}
         className="w-full max-h-20 object-cover rounded-xl mb-4"
       />
 
       {/* Title */}
-      <h2 className="text-2xl font-bold mb-1">{country.name.common}</h2>
+      <h2 className="text-2xl font-bold mb-1">{country.name}</h2>
       <p className="text-muted-foreground mb-4">
-        {country.name.official}
+        {country.name}
       </p>
 
       {/* Info grid */}
       <div className="grid grid-cols-2 gap-3 text-sm">
         <div>
           <p className="font-semibold">Capital</p>
-          <p>{country.capital?.[0] || "—"}</p>
+          <p>{country.capital || "ï¿½"}</p>
         </div>
 
         <div>
